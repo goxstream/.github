@@ -32,7 +32,7 @@ Pengelola proyek bertanggung jawab untuk memperjelas standar perilaku yang dapat
 
 ## Penegakan
 
-Insiden perilaku abusif, pelecehan, atau perilaku tidak dapat diterima lainnya dapat dilaporkan kepada tim pengelola proyek di `coc@goxstream.org`. Seluruh keluhan akan ditinjau dan diselidiki secara rahasia.
+Insiden perilaku abusif, pelecehan, atau perilaku tidak dapat diterima lainnya dapat dilaporkan kepada tim pengelola proyek di `coc@gox.my.id`. Seluruh keluhan akan ditinjau dan diselidiki secara rahasia.
 
 ---
 

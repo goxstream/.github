@@ -35,7 +35,7 @@ flowchart TD
 ### Kontak Pelaporan Privat
 
 Kirimkan rincian kerentanan secara privat ke email tim keamanan GoxStream:
-- **Email Keamanan**: `security@goxstream.org` (atau via GitHub Security Advisory di repositori terkait).
+- **Email Keamanan**: `security@gox.my.id` (atau via GitHub Security Advisory di repositori terkait).
 
 ### Informasi yang Perlu Dicantumkan dalam Laporan:
 1. Deskripsi rinci mengenai jenis kerentanan (misal: SSRF, XSS, Authentication Bypass, Injection).
