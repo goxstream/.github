@@ -1,0 +1,29 @@
+name: Usulan Fitur Baru
+description: Sampaikan usulan ide atau fitur baru untuk meningkatkan kualitas GoxStream.
+title: "feat: [Deskripsi Singkat Fitur Usulan]"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih atas ide dan usulan fitur Anda untuk GoxStream.
+  - type: textarea
+    id: feature-description
+    attributes:
+      label: Deskripsi Fitur
+      description: Jelaskan secara spesifik fitur baru yang Anda usulkan.
+      placeholder: Fitur pencarian tingkat lanjut dengan filter genre...
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Alasan & Manfaat
+      description: Mengapa fitur ini penting dan bagaimana fitur ini membantu pengguna?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Solusi Alternatif yang Dipertimbangkan
+      description: Jelaskan jika ada pendekatan atau opsi lain yang pernah dicoba.

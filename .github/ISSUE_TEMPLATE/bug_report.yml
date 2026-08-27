@@ -1,0 +1,45 @@
+name: Laporan Bug
+description: Buat laporan kesalahan atau perbaikan bug pada proyek GoxStream.
+title: "fix: [Deskripsi Singkat Bug]"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih telah bersedia melaporkan kendala pada proyek GoxStream. Mohon isi formulir di bawah ini dengan lengkap.
+  - type: textarea
+    id: description
+    attributes:
+      label: Deskripsi Masalah
+      description: Jelaskan secara singkat dan padat mengenai kesalahan yang terjadi.
+      placeholder: Masalah terjadi saat pengguna menekan tombol play...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Langkah-Langkah Reproduksi
+      description: Berikan urutan langkah untuk memicu bug tersebut.
+      placeholder: |
+        1. Buka halaman streaming anime...
+        2. Pilih episode 2...
+        3. Klik tombol fullscreen...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Perilaku yang Diharapkan
+      description: Jelaskan apa yang seharusnya terjadi secara normal.
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Target Runtime Terpengaruh
+      options:
+        - Cloudflare Workers / Edge Network
+        - Docker Container / Node.js Standalone
+        - Kedua Runtime
+    validations:
+      required: true
